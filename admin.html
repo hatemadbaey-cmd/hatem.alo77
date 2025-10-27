@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>لوحة الأدمن - المتجر الحديث</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <h1 class="logo">المتجر الحديث - لوحة الأدمن</h1>
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="products.html">المنتجات</a>
+    <a href="cart.html">السلة</a>
+    <a href="login.html">تسجيل الدخول</a>
+    <a href="contact.html">اتصل بنا</a>
+  </nav>
+</header>
+
+<main class="container">
+  <h2>إدارة المتجر</h2>
+
+  <section class="admin-section">
+    <h3>إضافة منتج جديد</h3>
+    <form id="add-product-form" class="admin-form">
+      <input id="p-title" placeholder="اسم المنتج" required>
+      <input id="p-price" placeholder="السعر" type="number" required>
+      <input id="p-image" placeholder="رابط صورة (اختياري)">
+      <button type="submit" class="btn">إضافة المنتج</button>
+    </form>
+  </section>
+
+  <section class="admin-section">
+    <h3>قائمة المنتجات</h3>
+    <div id="admin-products" class="products-grid"></div>
+  </section>
+
+  <section class="admin-section">
+    <h3>الشكاوى الواردة</h3>
+    <div id="complaints-list"></div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 المتجر الحديث - جميع الحقوق محفوظة</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
